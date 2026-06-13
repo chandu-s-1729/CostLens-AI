@@ -1,0 +1,59 @@
+/**
+ * constants/index.js
+ *
+ * App-wide immutable values. No logic here — values only.
+ */
+
+const MEETING_CATEGORIES = {
+    ENGINEERING: "Engineering",
+    PRODUCT: "Product",
+    OPERATIONS: "Operations",
+    ADMIN: "Admin",
+    RECRUITING: "Recruiting",
+    UNKNOWN: "Unknown",
+};
+
+const CLASSIFICATION_SOURCE = {
+    AI: "AI",
+    HUMAN: "HUMAN",
+};
+
+const REVIEW_STATUS = {
+    PENDING: "PENDING",
+    APPROVED: "APPROVED",
+    OVERRIDDEN: "OVERRIDDEN",
+};
+
+const HTTP_STATUS = {
+    OK: 200,
+    CREATED: 201,
+    ACCEPTED: 202,
+    NO_CONTENT: 204,
+    BAD_REQUEST: 400,
+    UNAUTHORIZED: 401,
+    FORBIDDEN: 403,
+    NOT_FOUND: 404,
+    CONFLICT: 409,
+    UNPROCESSABLE: 422,
+    TOO_MANY_REQUESTS: 429,
+    INTERNAL_SERVER_ERROR: 500,
+    SERVICE_UNAVAILABLE: 503,
+};
+
+const ERROR_CODES = {
+    VALIDATION_ERROR: "VALIDATION_ERROR",
+    NOT_FOUND: "NOT_FOUND",
+    CLASSIFICATION_FAILED: "CLASSIFICATION_FAILED",
+    INGESTION_ERROR: "INGESTION_ERROR",
+    RATE_LIMITED: "RATE_LIMITED",
+    INTERNAL_ERROR: "INTERNAL_ERROR",
+    COST_CALCULATION_ERROR: "COST_CALCULATION_ERROR",
+};
+
+module.exports = {
+    MEETING_CATEGORIES,
+    CLASSIFICATION_SOURCE,
+    REVIEW_STATUS,
+    HTTP_STATUS,
+    ERROR_CODES,
+};
